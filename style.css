@@ -1,0 +1,10 @@
+[style.css](https://github.com/user-attachments/files/36532260/style.css)
+html { scroll-behavior: smooth; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7fb; color: #1e293b; }
+.bg-tech { background: linear-gradient(135deg, #0f172a, #2e488f); }
+.hero-section { min-height: 92vh; background: linear-gradient(135deg, #0f172a 0%, #3150a8 60%, #0284c7 100%); color: white; display: flex; align-items: center; }
+.section-title { color: #4761a7; border-left: 5px solid #06b6d4; padding-left: 15px; font-weight: 700; }
+.feature-card { border: none; border-radius: 16px; transition: transform 0.3s ease; }
+.feature-card:hover { transform: translateY(-6px); }
+.project-box { border: none; border-radius: 18px; background: #ffffff; box-shadow: 0 6px 18px rgba(82, 81, 81, 0.08); }
+#parkourCanvas { background: #1a2849; border-radius: 12px; width: 100%; max-width: 600px; display: block; margin: 0 auto; border: 2px solid #06b6d4; }
